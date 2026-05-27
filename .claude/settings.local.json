@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip install *)",
+      "Bash(python *)",
+      "Bash(git config *)",
+      "Bash(export HOME=\"/c/Users/QKX\")",
+      "Read(//c/Users/QKX/**)",
+      "Bash(echo \"---\")",
+      "Bash(gh auth *)",
+      "Bash(ssh-keygen -t ed25519 -C 1986007044@QQ.COM -f /c/Users/QKX/.ssh/id_ed25519 -N '')",
+      "Bash(cat /c/Users/QKX/.ssh/id_ed25519.pub)",
+      "Bash(ssh-keyscan -p 443 ssh.github.com)",
+      "Bash(echo \"Host key added\")",
+      "Bash(ssh -T git@github.com)",
+      "Bash(ssh -F /c/Users/QKX/.ssh/config -T git@github.com)",
+      "Bash(ssh *)",
+      "Bash(git add *)",
+      "Bash(git commit *)"
+    ]
+  }
+}
